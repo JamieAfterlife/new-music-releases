@@ -397,7 +397,7 @@
     {
       "name": "Bilmuri",
       "mbid": "b09de30a-09ac-4cc9-8812-49bb12e2bfa6",
-      "lastfm_scrobbles": 217,
+      "lastfm_scrobbles": 235,
       "lastfm_user": "DeathbatAttack",
       "lastfm_scrobbles_12month": 42,
       "manual_tracking": true
@@ -1159,6 +1159,12 @@
       "name": "blink‐182",
       "mbid": "0743b15a-3c32-48c8-ad58-cb325350befa",
       "lastfm_scrobbles": 954,
+      "lastfm_user": "DeathbatAttack"
+    },
+    {
+      "name": "blink‐182",
+      "mbid": "0743b15a-3c32-48c8-ad58-cb325350befa",
+      "lastfm_scrobbles": 955,
       "lastfm_user": "DeathbatAttack"
     },
     {
@@ -2868,7 +2874,7 @@
       "lastfm_scrobbles_12month": 6,
       "lastfm_user": "DeathbatAttack",
       "manual_tracking": true,
-      "lastfm_scrobbles": 20
+      "lastfm_scrobbles": 21
     },
     {
       "name": "Guns N' Roses",
@@ -4866,6 +4872,12 @@
       "lastfm_user": "DeathbatAttack"
     },
     {
+      "name": "Koven",
+      "mbid": "ad110705-cbe6-4c47-9b99-8526e6db0f41",
+      "lastfm_scrobbles": 195,
+      "lastfm_user": "DeathbatAttack"
+    },
+    {
       "name": "Kublai Khan",
       "mbid": "83385b1c-e98b-42c3-845e-87964b8411e0",
       "lastfm_scrobbles": 91,
@@ -4908,7 +4920,7 @@
     {
       "name": "Left to Suffer",
       "mbid": "72956623-0271-4892-acca-1506e95c714d",
-      "lastfm_scrobbles": 76,
+      "lastfm_scrobbles": 77,
       "lastfm_user": "DeathbatAttack"
     },
     {
@@ -5448,7 +5460,7 @@
       "lastfm_scrobbles_12month": 34,
       "lastfm_user": "DeathbatAttack",
       "manual_tracking": true,
-      "lastfm_scrobbles": 58
+      "lastfm_scrobbles": 62
     },
     {
       "name": "Pendulum",
@@ -7235,6 +7247,12 @@
       "lastfm_user": "DeathbatAttack"
     },
     {
+      "name": "SeeYouSpaceCowboy",
+      "mbid": "5544d5e5-6260-4658-b4b6-d94638876b81",
+      "lastfm_scrobbles": 41,
+      "lastfm_user": "DeathbatAttack"
+    },
+    {
       "name": "Senses Fail",
       "mbid": "b4946461-dacb-4aa9-a77c-7b3231317794",
       "lastfm_scrobbles": 35,
@@ -7448,7 +7466,7 @@
     {
       "name": "Stray From the Path",
       "mbid": "0fff8ab2-c500-4564-b4f1-f4da7642d986",
-      "lastfm_scrobbles": 31,
+      "lastfm_scrobbles": 32,
       "lastfm_user": "DeathbatAttack"
     },
     {
@@ -7472,7 +7490,7 @@
     {
       "name": "Suicide Silence",
       "mbid": "4fd53e84-ffa1-4434-9146-3fab25ece7e0",
-      "lastfm_scrobbles": 907,
+      "lastfm_scrobbles": 908,
       "lastfm_user": "DeathbatAttack"
     },
     {
@@ -7733,7 +7751,7 @@
       "name": "The Plot in You",
       "mbid": "c2e7d4ac-5e30-4b55-99b7-e49d99fd7c63",
       "spotify_id": "1cJ5tVoeAEFcZBAwSZ0CtF",
-      "lastfm_scrobbles": 356,
+      "lastfm_scrobbles": 357,
       "lastfm_user": "DeathbatAttack"
     },
     {
@@ -7816,7 +7834,7 @@
       "name": "Thrown",
       "mbid": "fd012922-72b2-4aa7-b796-012f2177c5af",
       "spotify_id": "5eBCPtU2iPbzuMRre9BePt",
-      "lastfm_scrobbles": 291,
+      "lastfm_scrobbles": 292,
       "lastfm_user": "DeathbatAttack",
       "lastfm_scrobbles_12month": 8,
       "manual_tracking": true
