@@ -3885,6 +3885,15 @@
       ],
       "enabled": true,
       "discovered": true
+    },
+    {
+      "channel_id": "UCqQPtxhuPyg0CFMopoZ8Y1g",
+      "kind": "artist",
+      "artist_names": [
+        "Behemoth"
+      ],
+      "enabled": true,
+      "discovered": true
     }
   ]
 }
