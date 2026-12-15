@@ -3894,6 +3894,33 @@
       ],
       "enabled": true,
       "discovered": true
+    },
+    {
+      "channel_id": "UCo5vWC0c-aDlXAi39bM0-Jw",
+      "kind": "artist",
+      "artist_names": [
+        "Ibaraki"
+      ],
+      "enabled": true,
+      "discovered": true
+    },
+    {
+      "channel_id": "UCzNDPd795Dl6GQD-43lzn8g",
+      "kind": "artist",
+      "artist_names": [
+        "Limp Bizkit"
+      ],
+      "enabled": true,
+      "discovered": true
+    },
+    {
+      "channel_id": "UCxLbFcGicScOE07gwngd18g",
+      "kind": "artist",
+      "artist_names": [
+        "Meshuggah"
+      ],
+      "enabled": true,
+      "discovered": true
     }
   ]
 }
