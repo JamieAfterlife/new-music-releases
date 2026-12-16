@@ -3930,6 +3930,33 @@
       ],
       "enabled": true,
       "discovered": true
+    },
+    {
+      "channel_id": "UClA4bJaw7hzOOg2sGGGW8ig",
+      "kind": "artist",
+      "artist_names": [
+        "Ocean Grove"
+      ],
+      "enabled": true,
+      "discovered": true
+    },
+    {
+      "channel_id": "UCvnHFa-aNZ7h99sYOCHCyeQ",
+      "kind": "artist",
+      "artist_names": [
+        "Pathology"
+      ],
+      "enabled": true,
+      "discovered": true
+    },
+    {
+      "channel_id": "UCY_lVP6KV_CMMPy0yjXyXzA",
+      "kind": "artist",
+      "artist_names": [
+        "Scumfuck"
+      ],
+      "enabled": true,
+      "discovered": true
     }
   ]
 }
