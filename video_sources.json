@@ -3921,6 +3921,15 @@
       ],
       "enabled": true,
       "discovered": true
+    },
+    {
+      "channel_id": "UCrgjtdl0Bnp-0CenQHqLadw",
+      "kind": "artist",
+      "artist_names": [
+        "Napalm Death"
+      ],
+      "enabled": true,
+      "discovered": true
     }
   ]
 }
